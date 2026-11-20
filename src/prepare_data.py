@@ -49,12 +49,6 @@ def normalize_header(value: object) -> str:
 
 
 def parse_dms_pair(value: object) -> tuple[float | None, float | None]:
-    """Zwraca (latitude, longitude) w stopniach dziesiętnych.
-
-    W zbiorze PRNG dotyczącym Polski pierwsza liczba to N, druga E.
-    Jeżeli kierunki podano jawnie, stosowane są ich znaki.
-    Sekundy równe 60 są poprawnie przeliczane, nie obcinane.
-    """
     text = normalize_text(value)
     matches = list(DMS.finditer(text))
     if len(matches) != 2:
