@@ -1,0 +1,10 @@
+Zestaw cech,Model,Accuracy,Macro F1
+A - koncowki ow owo,Logistic Regression,0.5686187354150462,0.47554496060069973
+A - koncowki ow owo,k-NN,0.4868318702078009,0.42415011063222213
+A - koncowki ow owo,Random Forest,0.5686187354150462,0.47554496060069973
+B - cechy podstawowe,Logistic Regression,0.5728414268252028,0.5463922981871825
+B - cechy podstawowe,k-NN,0.568174241582398,0.5661743375527301
+B - cechy podstawowe,Random Forest,0.5816201800200023,0.5655644882994613
+C - wszystkie cechy,Logistic Regression,0.6677408600955662,0.6675649628748273
+C - wszystkie cechy,k-NN,0.6386265140571175,0.6386252244210396
+C - wszystkie cechy,Random Forest,0.6501833537059674,0.6501392830590402
