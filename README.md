@@ -12,11 +12,14 @@ prng-klasyfikacja/
 │   └── processed/         # oczyszczony CSV
 ├── src/
 │   ├── __init__.py
+│   ├── experiments/
+│   ├── results/          # tabele i wykresy z eksperymentów
 │   └── prepare_data.py    # pierwszy etap: import, walidacja i cechy
 ├── tests/
 │   └── test_prepare_data.py
 ├── notebooks/             # analiza rozkładów i wykresy (kolejny etap)
-├── results/               # audyt i przyszłe wyniki modeli
+├── results/               # audyt i wyniki analizy eksploracyjnej
+├── main_experiments.py
 ├── .gitignore
 ├── requirements.txt
 └── README.md
@@ -47,6 +50,16 @@ python -m src.prepare_data --input data/raw/prng.xlsx --sheet "NAZWA_ARKUSZA"
 ```
 
 Wyniki: `data/processed/miejscowosci.csv` (UTF-8 z BOM, separator `,`) i `results/audyt.json`.
+
+## Uruchomienie eksperymentów
+
+Po przygotowaniu `data/processed/miejscowosci.csv` uruchom w katalogu projektu:
+
+```powershell
+python main_experiments.py
+```
+
+Skrypt porównuje modele bazowe, zestawy cech i liczbę sąsiadów w k-NN. Zapisuje tabele CSV i wykresy PNG w `src/results/`. Zamknij okno wyświetlonego wykresu, aby przejść dalej.
 
 ## Przyjęte decyzje metodologiczne
 
